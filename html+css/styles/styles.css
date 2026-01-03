@@ -42,6 +42,11 @@ button {
     color: #007BFF;
 }
 
+.container{
+    max-width: 1200px;
+    margin-left: 0 auto;
+    padding: 20px;
+}
 /* Main styles */
 
 /* Footer styles */
