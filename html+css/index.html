@@ -2,31 +2,42 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A simple HTML document">
+    <meta class="viewport" content="width=device-width, initial-scale=1.0">
+    <meta class="description" content="A simple HTML document">
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
     <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
     <!-- header section -->
-    <header>
+    <header class="header">
         <nav>
             <a href="index.html">
                 <img src="./images/procode.png" alt="logo image">
             </a>
             <ul>
-                <li>Послуги</li>
-                <li>Про нас</li>
-                <li>Технології</li>
-                <li>Контакти</li>
+                <li>
+                    <a href="#services">Послуги</a>
+                </li>
+                <li>
+                    <a href="#about">Про нас</a>
+                </li>
+                <li>
+                    <a href="#technologies">Технології</a>
+                </li>
+                <li>
+                    <a href="#contacts">Контакти</a>
+                </li>
             </ul>
         </nav>
     
     </header>
     <main>
         <!-- hero section -->
-        <section>
+        <section id="hero" class="hero">
             <div>
                 <h2>Ми створюємо та підтримуємо онлайн-продукти</h2>
                 <p>Ми розробляємо та допомагаємо розробляти онлайн-сервіси, вебсайти та мобільні додатки.</p>
@@ -34,120 +45,131 @@
                 </div>
             </section>
         <!-- what we do  section -->
-        <section>
+        <section id="services" class="services">
             <h2>Наша студія надає послуги</h2>
             <p>Ми розробляємо та допомагаємо розробляти онлайн-сервіси, сайти та мобільні додатки.</p>
             <ul>
                 <li>
                     <img src="./images/computer-graphic.png" alt="section logo">
                     <h3>Проектування i прототипування</h3>
-                    <div name="line" ></div>
+                    <div class="line" ></div>
                     <button type="button">Дізнатися більше</button>
                 </li>
                 <li>
                     <img src="./images/computer-graphic.png" alt="section logo">
                     <h3>Дизайн сайтiв та інтерфейсів</h3>
-                    <div name="line" ></div>
+                    <div class="line" ></div>
                     <button type="button">Дізнатися більше</button>
                 </li>
                 <li>
                     <img src="./images/computer-graphic.png" alt="section logo">
                     <h3>Розробка сайтів і інтернет-магазинів</h3>
-                    <div name="line" ></div>
+                    <div class="line" ></div>
                     <button type="button">Дізнатися більше</button>
                 </li>
                 <li>
                     <img src="./images/computer-graphic.png" alt="section logo">
-                    <h3>Розробка веб-додатків та API</h3>
-                    <div name="line" ></div>
+                    <h3>Розробка веб-застосунків та API</h3>
+                    <div class="line" ></div>
                     <button type="button">Дізнатися більше</button>
                 </li>
                 <li>
                     <img src="./images/computer-graphic.png" alt="section logo">
                     <h3>Мобільна розробка аплікації</h3>
-                    <div name="line" ></div>
+                    <div class="line" ></div>
                     <button type="button">Дізнатися більше</button>
                 </li>
                 <li>
                     <img src="./images/computer-graphic.png" alt="section logo">
                     <h3>Супровід i підтримка</h3>
-                    <div name="line" ></div>
+                    <div class="line" ></div>
                     <button type="button">Дізнатися більше</button>
                 </li>
             </ul>
         </section>
         <!-- about us section -->
-        <section>
+        <section id="about" class="about">
             <h3>Про студію</h3>
             <p>Фанати веб та мобільних технологій, проектування та дизайну. Готові до складних та довгострокових проектів. Перебуваємо в Іннополісі та Казані, працюємо по всьому світу. Хочемо приносити користь, висуваємо високі вимоги до себе та клієнтів. Віримо в синергію та спільну плідну працю.</p>
             <ul>
                 <li>
-                    <span>200 м.кв.</span>
-                    <div name="line"></div>
+                    <h4>200 м.кв.</h4>
+                    <div class="line"></div>
                     <p>Площа офісу нашої компанії</p>
                 </li>
                 <li>
-                    <span>20 людей</span>
-                    <div name="line"></div>
+                    <h4>20 людей</h4>
+                    <div class="line"></div>
                     <p>Готові працювати над вашими проектами</p>
                 </li>
                 <li>
-                    <span>Більше 5 років</span>
-                    <div name="line"></div>
+                    <h4>Більше 5 років</h4>
+                    <div class="line"></div>
                     <p>Досвіду роботи наших програмістів</p>
                 </li>
             </ul>
         </section>
         <!-- contact section -->
-        <section></section>
+        <section id="contacts" class="contacts">
+            <h2>Заповніть форму і ми зв'яжемося з вами</h2>
+            <form action="#">
+                <input type="text" placeholder="Ваше ім'я" required>
+                <input type="phone" placeholder="Номер телефону" required>
+                <input type="checkbox" id="consent" required name="consent">
+                <label for="consent">Я погоджуюсь на обробку моїх персональних даних</label>
+                <button type="submit">Відправити</button>
+            </form>
+        </section>
         <!-- technologies section -->
-        <section>
+        <section id="technologies" class="technologies">
             <h2>Технології, які ми використовуємо </h2>
             <p>Розробляємо та допомагаємо розвивати онлайн-сервіси, сайти та мобільні застосунки.</p>
             <ul>
                 <li>
-                   <h4>PYTHON</h4>
-                   <div name="line"></div>
-                   <p>Мова програмування високого рівня, що використовується для розробки веб-додатків, автоматизації, аналізу даних та штучного інтелекту.</p>
+                <h4>PYTHON</h4>
+                <div class="line"></div>
+                <p>Мова програмування високого рівня, що використовується для розробки веб-додатків, автоматизації, аналізу даних та штучного інтелекту.</p>
                 </li>
                 <li>
-                   <h4>БАЗИ ДАНИХ</h4>
-                   <div name="line"></div>
-                   <p>Системи управління базами даних, що використовуються для зберігання, обробки та аналізу даних.</p>
+                <h4>БАЗИ ДАНИХ</h4>
+                <div class="line"></div>
+                <p>Системи управління базами даних, що використовуються для зберігання, обробки та аналізу даних.</p>
                 </li>
                 <li>
-                   <h4>JAVASCRIPT</h4>
-                   <div name="line"></div>
-                   <p>Мова програмування, що використовується для створення інтерактивних елементів на веб-сторінках.</p>
+                <h4>JAVASCRIPT</h4>
+                <div class="line"></div>
+                <p>Мова програмування, що використовується для створення інтерактивних елементів на веб-сторінках.</p>
                 </li>
                 <li>
-                   <h4>IOS розробка</h4>
-                   <div name="line"></div>
-                   <p>Розробка мобільних додатків для платформи iOS з використанням Swift та Objective-C.</p>
+                <h4>IOS розробка</h4>
+                <div class="line"></div>
+                <p>Розробка мобільних додатків для платформи iOS з використанням Swift та Objective-C.</p>
                 </li>
                 <li>
-                   <h4>ANDROID</h4>
-                   <div name="line"></div>
-                   <p>Операційна система для мобільних пристроїв, що базується на ядрі Linux.</p>
+                <h4>ANDROID</h4>
+                <div class="line"></div>
+                <p>Операційна система для мобільних пристроїв, що базується на ядрі Linux.</p>
                 </li>
                 <li>
                     <h4>PHP7</h4>
-                    <div name="line"></div>
+                    <div class="line"></div>
                     <p>Серверна мова програмування, що використовується для створення динамічних веб-сторінок та веб-додатків.</p>
                 </li>
             </ul>
         </section>
     </main>
     <!-- footer section -->
-    <footer>
-        <div name="line"></div>
+    <footer class="footer">
+        <div class="line"></div>
         <div>
             <h2>Давайте працювати разом</h2>
             <img src="./images/hand-shake.png" alt="">
         </div>
         <button type="submit">Відправити заявку</button>
-        <span>work@procode.ua</span>
-        <span>+3 800 320 00 60</span>
+        <address>
+            <a href="mailto:work@procode.ua">work@procode.ua</a>
+            <a href="tel:+38003200060">+3 800 320 00 60</a>
+        </address>
     </footer>
 </body>
 </html>
