@@ -50,12 +50,11 @@ a {
   max-width: 1200px;
   margin: 0 auto;
 }
-section h2 {
+section h2, footer h2 {
   font-weight: 700;
   font-size: 40px;
   line-height: 1.25;
   margin-bottom: 14px;
-  color: rgba(51, 51, 51, 1);
 }
 section .section-text {
   max-width: 522px;
@@ -67,9 +66,7 @@ section .section-text {
 }
 /* Header styles */
 .header {
-  height: 90px;
   padding: 35px 0px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
   width: 1817px;
 }
 
@@ -160,27 +157,17 @@ section .section-text {
 .button-text {
   margin-right: 0px;
 }
+.up-line{
+    position: absolute;
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
 /* Main styles */
 .services {
   background: rgba(255, 255, 255, 1);
   padding-top: 135px;
   padding-bottom: 135px;
 }
-/* .services h2 {
-  font-weight: 700;
-  font-size: 40px;
-  line-height: 1.25;
-  margin-bottom: 14px;
-  color: rgba(51, 51, 51, 1);
-}
-.services-text {
-  max-width: 522px;
-  font-weight: 400;
-  font-size: 18px;
-  line-height: 1.22;
-  margin-bottom: 97px;
-  color: rgba(102, 102, 102, 1);
-} */
 .services-content {
   display: flex;
   flex-wrap: wrap;
@@ -283,4 +270,143 @@ section .section-text {
 .section-text.about-text{
     max-width: 800px;
 }
+
+/* contacts section */
+.contacts h2 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.25;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 44px;
+}
+.contacts-wrapper {
+  background-image: url('../images/rect.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* висота як у макеті */
+  min-height: 607px;
+  position: relative;
+}
+.contacts-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 0;
+}
+.contacts {
+  position: relative;
+  z-index: 1;
+  padding-top: 110px;
+  padding-bottom: 110px;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  max-width: 460px;
+}
+.contact-form input{
+    height: 59px;
+    border-radius: 7px;
+    border: none;
+    padding: 0px 20px;
+    font-size: 14px;
+    line-height: 1.21;
+}
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.label-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 14px;
+  line-height: 1.21;
+}
+
+/* technologies section */
+.technologies {
+  padding-top: 118px;
+  padding-bottom: 124px;
+}
+.technologies.section-text {
+  margin-bottom: 87px;
+}
+.flex-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: space-between;
+    gap: 79px 0px;
+}
+.flex-technologies .line{
+    width: 320px;
+    border: 1px solid rgba(189, 189, 189, 1);
+    margin-bottom: 15px;
+}
+.flex-technologies .item{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    color: rgba(130, 130, 130, 1);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-top: 10px;
+}
 /* Footer styles */
+.footer-wrapper {
+  /* height: 527px; */
+  background: rgba(20, 20, 20, 1);
+  padding-top: 80px;
+}
+.footer .line {
+  width: 133px;
+  height: 0;
+  border: 1px solid rgba(254, 210, 51, 1);
+  margin-bottom: 36px;
+}
+.footer h2 {
+  color: rgba(255, 255, 255, 1);
+}
+.footer-content {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  margin-bottom: 32px;
+}
+.footer button {
+    margin-bottom: 36px;
+}
+.address {
+    display: flex;
+    flex-direction: column;
+}
+.mail{
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.21;
+    color: rgba(255, 255, 255, 1);
+}
+.phone{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.21;
+    margin-top: 10px;
+    margin-bottom: 79px;
+    color: rgba(255, 255, 255, 1);
+}
+.down-line{
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.down-block{
+    padding-top: 32px;
+    padding-bottom: 32px;
+    background-color: rgba(20, 20, 20, 1);;
+}

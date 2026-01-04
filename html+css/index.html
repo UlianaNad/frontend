@@ -38,6 +38,7 @@
           </ul>
         </nav>
       </header>
+        <div class="up-line"></div>
       <!-- hero section -->
       <section id="hero" class="hero container">
         <div class="hero-content">
@@ -173,22 +174,29 @@
         </div>
       </section>
       <!-- contact section -->
-      <section id="contacts" class="contacts">
-        <h2>Заповніть форму і ми зв'яжемося з вами</h2>
-        <form action="#">
-          <input type="text" placeholder="Ваше ім'я" required />
-          <input type="phone" placeholder="Номер телефону" required />
-          <input type="checkbox" id="consent" required name="consent" />
-          <label for="consent">Я погоджуюсь на обробку моїх персональних даних</label>
-          <button type="submit">Відправити</button>
-        </form>
-      </section>
+       <div class="contacts-wrapper">
+            <section id="contacts" class="contacts container">
+                <h2>Заповніть форму і ми зв'яжемося з вами</h2>
+                <form action="#" class="contact-form">
+                    <input type="text" placeholder="Ваше ім'я" required />
+                    <input type="phone" placeholder="Номер телефону" required />
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" id="consent" required name="consent" />
+                        <label for="consent" class="label-checkbox">Я погоджуюсь на обробку моїх персональних даних</label>
+                    </div>
+                    <button type="button">
+                        <p class="button-text">Відправити</p>
+                        <img src="./images/Vector.svg" alt="arrow icon" />
+                    </button>
+                </form>
+            </section>
+        </div>
       <!-- technologies section -->
       <section id="technologies" class="technologies container">
         <h2>Технології, які ми використовуємо</h2>
         <p class="section-text">Розробляємо та допомагаємо розвивати онлайн-сервіси, сайти та мобільні застосунки.</p>
-        <ul class="flex-about">
-          <li class="about-item">
+        <ul class="flex-about flex-technologies">
+          <li class="item">
             <h4>PYTHON</h4>
             <div class="line"></div>
             <p>
@@ -196,7 +204,7 @@
               автоматизації, аналізу даних та штучного інтелекту.
             </p>
           </li>
-          <li class="about-item">
+          <li class="item">
             <h4>БАЗИ ДАНИХ</h4>
             <div class="line"></div>
             <p>
@@ -204,7 +212,7 @@
               аналізу даних.
             </p>
           </li>
-          <li class="about-item">
+          <li class="item">
             <h4>JAVASCRIPT</h4>
             <div class="line"></div>
             <p>
@@ -212,19 +220,19 @@
               веб-сторінках.
             </p>
           </li>
-          <li class="about-item">
+          <li class="item">
             <h4>IOS розробка</h4>
             <div class="line"></div>
             <p>
               Розробка мобільних додатків для платформи iOS з використанням Swift та Objective-C.
             </p>
           </li>
-          <li class="about-item">
+          <li class="item">
             <h4>ANDROID</h4>
             <div class="line"></div>
             <p>Операційна система для мобільних пристроїв, що базується на ядрі Linux.</p>
           </li>
-          <li>
+          <li class="item">
             <h4>PHP7</h4>
             <div class="line"></div>
             <p>
@@ -236,17 +244,24 @@
       </section>
     </main>
     <!-- footer section -->
-    <footer class="footer">
-      <div class="line"></div>
-      <div>
-        <h2>Давайте працювати разом</h2>
-        <img src="./images/hand-shake.png" alt="" />
-      </div>
-      <button type="submit">Відправити заявку</button>
-      <address>
-        <a href="mailto:work@procode.ua">work@procode.ua</a>
-        <a href="tel:+38003200060">+3 800 320 00 60</a>
-      </address>
-    </footer>
+    <div class="footer-wrapper">
+        <footer class="footer container">
+            <div class="line"></div>
+            <div class="footer-content">
+                <h2>Давайте працювати разом</h2>
+                <img src="./images/hand-shake.png" alt="" />
+            </div>
+            <button type="button">
+                <p class="button-text">Відправити заявку</p>
+                <img src="./images/Vector.svg" alt="arrow icon" />
+            </button>
+            <div class="address">
+                <a class="mail" href="mailto:work@procode.ua">work@procode.ua</a>
+                <a class="phone" href="tel:+38003200060">+3 800 320 00 60</a>
+            </div>
+        </footer>
+        <div class="down-line"></div>
+        <div class="down-block"></div>
+    </div>
   </body>
 </html>
